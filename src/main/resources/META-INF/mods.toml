@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="dmzhalfsaiyan"
+version="1.0.0"
+displayName="DMZ Demi-Saiyan"
+authors="NiferX"
+description='''Ajoute la race Demi-Saiyan : le Zenkai, la queue et les transformations Saiyan, plus l'apprentissage, l'adrénaline et le ki payé en vie des Humains.'''
+
+[[dependencies.dmzhalfsaiyan]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dmzhalfsaiyan]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dmzhalfsaiyan]]
+    modId="dragonminez"
+    mandatory=true
+    versionRange="[2.2.1,3.0.0)"
+    ordering="BEFORE"
+    side="BOTH"
