@@ -23,7 +23,7 @@ public class DmzHalfSaiyanMod {
     public static final String MOD_ID = "dmzhalfsaiyan";
     public static final String RACE_ID = "halfsaiyan";
     /** Bump when the shipped race JSON changes so an older config is rewritten. */
-    public static final String RACE_VERSION = "2";
+    public static final String RACE_VERSION = "8";
 
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final String[] RACE_FILES = {

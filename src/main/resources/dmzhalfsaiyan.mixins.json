@@ -12,7 +12,9 @@
   ],
   "client": [
     "RacialSkillPartsMixin",
-    "BodyFormsMixin"
+    "BodyFormsMixin",
+    "BeastAuraMixin",
+    "BeastOutlineMixin"
   ],
   "injectors": {
     "defaultRequire": 1
